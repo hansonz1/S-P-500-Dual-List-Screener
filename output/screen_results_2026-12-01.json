@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-01",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "ABNB",
+   "name": "Airbnb",
+   "type": "golden",
+   "barTime": "2026-11-30T13:30",
+   "ema36": 176.6525,
+   "ema90": 176.5941,
+   "close": 178.06
+  },
+  {
+   "ticker": "ABT",
+   "name": "Abbott Laboratories",
+   "type": "death",
+   "barTime": "2026-11-30T13:30",
+   "ema36": 106.3945,
+   "ema90": 106.3954,
+   "close": 106.39
+  },
+  {
+   "ticker": "ADSK",
+   "name": "Autodesk",
+   "type": "death",
+   "barTime": "2026-11-30T13:30",
+   "ema36": 251.9497,
+   "ema90": 252.2216,
+   "close": 242.69
+  },
+  {
+   "ticker": "AMCR",
+   "name": "Amcor",
+   "type": "golden",
+   "barTime": "2026-11-30T15:30",
+   "ema36": 44.5374,
+   "ema90": 44.5268,
+   "close": 45.515
+  },
+  {
+   "ticker": "BX",
+   "name": "Blackstone Inc.",
+   "type": "golden",
+   "barTime": "2026-11-30T09:30",
+   "ema36": 118.1335,
+   "ema90": 118.058,
+   "close": 122.605
+  },
+  {
+   "ticker": "DAL",
+   "name": "Delta Air Lines",
+   "type": "death",
+   "barTime": "2026-11-30T13:30",
+   "ema36": 84.3172,
+   "ema90": 84.3282,
+   "close": 84.125
+  },
+  {
+   "ticker": "DOV",
+   "name": "Dover Corporation",
+   "type": "golden",
+   "barTime": "2026-11-30T11:30",
+   "ema36": 204.3413,
+   "ema90": 204.3061,
+   "close": 206.9
+  },
+  {
+   "ticker": "GD",
+   "name": "General Dynamics",
+   "type": "golden",
+   "barTime": "2026-11-30T13:30",
+   "ema36": 356.0071,
+   "ema90": 355.7966,
+   "close": 362.56
+  },
+  {
+   "ticker": "HWM",
+   "name": "Howmet Aerospace",
+   "type": "golden",
+   "barTime": "2026-11-30T11:30",
+   "ema36": 214.7616,
+   "ema90": 214.7412,
+   "close": 220.18
+  },
+  {
+   "ticker": "J",
+   "name": "Jacobs Solutions",
+   "type": "death",
+   "barTime": "2026-11-30T09:30",
+   "ema36": 152.4477,
+   "ema90": 152.6796,
+   "close": 146.325
+  },
+  {
+   "ticker": "JBHT",
+   "name": "J.B. Hunt",
+   "type": "golden",
+   "barTime": "2026-11-30T11:30",
+   "ema36": 226.6752,
+   "ema90": 226.5911,
+   "close": 234.115
+  },
+  {
+   "ticker": "KDP",
+   "name": "Keurig Dr Pepper",
+   "type": "death",
+   "barTime": "2026-11-30T13:30",
+   "ema36": 35.3182,
+   "ema90": 35.3502,
+   "close": 33.81
+  },
+  {
+   "ticker": "LEN",
+   "name": "Lennar",
+   "type": "death",
+   "barTime": "2026-11-30T15:30",
+   "ema36": 84.1911,
+   "ema90": 84.2688,
+   "close": 82.28
+  },
+  {
+   "ticker": "LHX",
+   "name": "L3Harris",
+   "type": "golden",
+   "barTime": "2026-11-30T09:30",
+   "ema36": 260.8188,
+   "ema90": 260.8102,
+   "close": 264.73
+  },
+  {
+   "ticker": "MDT",
+   "name": "Medtronic",
+   "type": "death",
+   "barTime": "2026-11-30T09:30",
+   "ema36": 98.8345,
+   "ema90": 98.9281,
+   "close": 94.19
+  },
+  {
+   "ticker": "MOS",
+   "name": "Mosaic Company (The)",
+   "type": "golden",
+   "barTime": "2026-11-30T15:30",
+   "ema36": 20.4334,
+   "ema90": 20.4139,
+   "close": 21.025
+  },
+  {
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "type": "golden",
+   "barTime": "2026-11-30T13:30",
+   "ema36": 221.0865,
+   "ema90": 220.9632,
+   "close": 242.295
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "type": "golden",
+   "barTime": "2026-11-30T09:30",
+   "ema36": 348.9808,
+   "ema90": 347.1932,
+   "close": 406.65
+  },
+  {
+   "ticker": "PCAR",
+   "name": "Paccar",
+   "type": "golden",
+   "barTime": "2026-11-30T13:30",
+   "ema36": 106.1086,
+   "ema90": 106.1078,
+   "close": 107.97
+  },
+  {
+   "ticker": "PYPL",
+   "name": "PayPal",
+   "type": "golden",
+   "barTime": "2026-11-30T11:30",
+   "ema36": 57.2988,
+   "ema90": 57.2948,
+   "close": 59.015
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "type": "golden",
+   "barTime": "2026-11-30T09:30",
+   "ema36": 381.916,
+   "ema90": 381.2866,
+   "close": 406.56
+  }
+ ],
+ "bb": []
+}
