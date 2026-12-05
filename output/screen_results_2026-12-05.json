@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-05",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "ACGL",
+   "name": "Arch Capital Group",
+   "type": "death",
+   "barTime": "2026-12-04T11:30",
+   "ema36": 107.1662,
+   "ema90": 107.1742,
+   "close": 104.83
+  },
+  {
+   "ticker": "ACN",
+   "name": "Accenture",
+   "type": "golden",
+   "barTime": "2026-12-04T09:30",
+   "ema36": 238.5456,
+   "ema90": 237.9937,
+   "close": 261.76
+  },
+  {
+   "ticker": "AIG",
+   "name": "American International Group",
+   "type": "death",
+   "barTime": "2026-12-04T11:30",
+   "ema36": 80.9421,
+   "ema90": 80.9694,
+   "close": 79.89
+  },
+  {
+   "ticker": "AME",
+   "name": "Ametek",
+   "type": "golden",
+   "barTime": "2026-12-04T09:30",
+   "ema36": 237.4946,
+   "ema90": 237.4763,
+   "close": 241.87
+  },
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "type": "death",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 3234.6987,
+   "ema90": 3235.6995,
+   "close": 3144.96
+  },
+  {
+   "ticker": "BF-B",
+   "name": "Brown\u2013Forman",
+   "type": "golden",
+   "barTime": "2026-12-04T15:30",
+   "ema36": 29.4842,
+   "ema90": 29.4611,
+   "close": 30.465
+  },
+  {
+   "ticker": "BNY",
+   "name": "BNY Mellon",
+   "type": "death",
+   "barTime": "2026-12-04T09:30",
+   "ema36": 148.5722,
+   "ema90": 148.5871,
+   "close": 146.12
+  },
+  {
+   "ticker": "DE",
+   "name": "Deere & Company",
+   "type": "golden",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 653.4339,
+   "ema90": 653.1673,
+   "close": 670.01
+  },
+  {
+   "ticker": "DHR",
+   "name": "Danaher Corporation",
+   "type": "golden",
+   "barTime": "2026-12-04T15:30",
+   "ema36": 228.8454,
+   "ema90": 228.7808,
+   "close": 232.6
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "type": "golden",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 344.754,
+   "ema90": 343.3678,
+   "close": 393.86
+  },
+  {
+   "ticker": "FISV",
+   "name": "Fiserv",
+   "type": "death",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 57.3541,
+   "ema90": 57.4795,
+   "close": 53.67
+  },
+  {
+   "ticker": "HIG",
+   "name": "Hartford (The)",
+   "type": "death",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 136.1365,
+   "ema90": 136.1478,
+   "close": 134.525
+  },
+  {
+   "ticker": "INCY",
+   "name": "Incyte",
+   "type": "golden",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 118.9997,
+   "ema90": 118.9632,
+   "close": 121.105
+  },
+  {
+   "ticker": "J",
+   "name": "Jacobs Solutions",
+   "type": "golden",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 152.2165,
+   "ema90": 152.143,
+   "close": 155.155
+  },
+  {
+   "ticker": "JCI",
+   "name": "Johnson Controls",
+   "type": "golden",
+   "barTime": "2026-12-04T09:30",
+   "ema36": 141.5411,
+   "ema90": 141.5031,
+   "close": 144.035
+  },
+  {
+   "ticker": "OKE",
+   "name": "Oneok",
+   "type": "golden",
+   "barTime": "2026-12-04T11:30",
+   "ema36": 89.0386,
+   "ema90": 88.9769,
+   "close": 91.165
+  },
+  {
+   "ticker": "PKG",
+   "name": "Packaging Corporation of America",
+   "type": "golden",
+   "barTime": "2026-12-04T09:30",
+   "ema36": 246.1545,
+   "ema90": 246.1194,
+   "close": 249.37
+  },
+  {
+   "ticker": "PNW",
+   "name": "Pinnacle West Capital",
+   "type": "golden",
+   "barTime": "2026-12-04T15:30",
+   "ema36": 103.7227,
+   "ema90": 103.6721,
+   "close": 105.34
+  },
+  {
+   "ticker": "REG",
+   "name": "Regency Centers",
+   "type": "golden",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 74.7788,
+   "ema90": 74.7432,
+   "close": 76.08
+  },
+  {
+   "ticker": "RVTY",
+   "name": "Revvity",
+   "type": "golden",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 154.2654,
+   "ema90": 154.2639,
+   "close": 156.74
+  },
+  {
+   "ticker": "SRE",
+   "name": "Sempra",
+   "type": "golden",
+   "barTime": "2026-12-04T13:30",
+   "ema36": 79.9371,
+   "ema90": 79.9254,
+   "close": 81.69
+  },
+  {
+   "ticker": "XYL",
+   "name": "Xylem Inc.",
+   "type": "golden",
+   "barTime": "2026-12-04T09:30",
+   "ema36": 97.4284,
+   "ema90": 97.2983,
+   "close": 101.5
+  }
+ ],
+ "bb": [
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "type": "above",
+   "close": 396.13,
+   "upper": 390.4553,
+   "lower": 259.5061,
+   "beta": 1.2336,
+   "betaMean": 1.1637
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "type": "above",
+   "close": 178.27,
+   "upper": 175.3352,
+   "lower": 92.597,
+   "beta": 1.0052,
+   "betaMean": 0.9676
+  }
+ ]
+}
