@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-08",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "AME",
+   "name": "Ametek",
+   "type": "death",
+   "barTime": "2026-12-07T13:30",
+   "ema36": 237.6129,
+   "ema90": 237.6224,
+   "close": 234.525
+  },
+  {
+   "ticker": "AMT",
+   "name": "American Tower",
+   "type": "golden",
+   "barTime": "2026-12-07T15:30",
+   "ema36": 185.2038,
+   "ema90": 185.1392,
+   "close": 188.855
+  },
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "type": "golden",
+   "barTime": "2026-12-07T09:30",
+   "ema36": 349.5018,
+   "ema90": 348.9937,
+   "close": 380.445
+  },
+  {
+   "ticker": "CF",
+   "name": "CF Industries",
+   "type": "death",
+   "barTime": "2026-12-07T13:30",
+   "ema36": 119.2916,
+   "ema90": 119.3005,
+   "close": 117.69
+  },
+  {
+   "ticker": "EME",
+   "name": "Emcor",
+   "type": "death",
+   "barTime": "2026-12-07T15:30",
+   "ema36": 661.706,
+   "ema90": 661.8486,
+   "close": 651.76
+  },
+  {
+   "ticker": "GPC",
+   "name": "Genuine Parts Company",
+   "type": "golden",
+   "barTime": "2026-12-07T15:30",
+   "ema36": 123.5291,
+   "ema90": 123.5237,
+   "close": 124.66
+  },
+  {
+   "ticker": "JCI",
+   "name": "Johnson Controls",
+   "type": "death",
+   "barTime": "2026-12-07T11:30",
+   "ema36": 141.3744,
+   "ema90": 141.5222,
+   "close": 136.24
+  },
+  {
+   "ticker": "KKR",
+   "name": "KKR & Co.",
+   "type": "death",
+   "barTime": "2026-12-07T11:30",
+   "ema36": 95.1024,
+   "ema90": 95.1276,
+   "close": 92.95
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "type": "golden",
+   "barTime": "2026-12-07T13:30",
+   "ema36": 630.0622,
+   "ema90": 629.8023,
+   "close": 650.085
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "type": "death",
+   "barTime": "2026-12-07T15:30",
+   "ema36": 140.3071,
+   "ema90": 140.3519,
+   "close": 137.69
+  },
+  {
+   "ticker": "PNW",
+   "name": "Pinnacle West Capital",
+   "type": "death",
+   "barTime": "2026-12-07T11:30",
+   "ema36": 103.7005,
+   "ema90": 103.7097,
+   "close": 103.42
+  },
+  {
+   "ticker": "PRU",
+   "name": "Prudential Financial",
+   "type": "death",
+   "barTime": "2026-12-07T09:30",
+   "ema36": 120.1897,
+   "ema90": 120.2436,
+   "close": 118.48
+  },
+  {
+   "ticker": "ZTS",
+   "name": "Zoetis",
+   "type": "golden",
+   "barTime": "2026-12-07T13:30",
+   "ema36": 81.0023,
+   "ema90": 80.9461,
+   "close": 83.33
+  }
+ ],
+ "bb": []
+}
