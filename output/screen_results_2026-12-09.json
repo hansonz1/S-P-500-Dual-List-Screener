@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-09",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie",
+   "type": "golden",
+   "barTime": "2026-12-08T09:30",
+   "ema36": 289.2103,
+   "ema90": 289.1739,
+   "close": 290.81
+  },
+  {
+   "ticker": "AMCR",
+   "name": "Amcor",
+   "type": "death",
+   "barTime": "2026-12-08T15:30",
+   "ema36": 44.6501,
+   "ema90": 44.6583,
+   "close": 43.96
+  },
+  {
+   "ticker": "BR",
+   "name": "Broadridge Financial Solutions",
+   "type": "golden",
+   "barTime": "2026-12-08T09:30",
+   "ema36": 184.0452,
+   "ema90": 183.9415,
+   "close": 194.77
+  },
+  {
+   "ticker": "BXP",
+   "name": "BXP, Inc.",
+   "type": "death",
+   "barTime": "2026-12-08T13:30",
+   "ema36": 62.9356,
+   "ema90": 62.9507,
+   "close": 62.37
+  },
+  {
+   "ticker": "ETR",
+   "name": "Entergy",
+   "type": "death",
+   "barTime": "2026-12-08T11:30",
+   "ema36": 108.3813,
+   "ema90": 108.429,
+   "close": 106.14
+  },
+  {
+   "ticker": "INCY",
+   "name": "Incyte",
+   "type": "death",
+   "barTime": "2026-12-08T15:30",
+   "ema36": 119.0711,
+   "ema90": 119.1085,
+   "close": 116.86
+  },
+  {
+   "ticker": "MCO",
+   "name": "Moody's Corporation",
+   "type": "golden",
+   "barTime": "2026-12-08T11:30",
+   "ema36": 489.539,
+   "ema90": 489.1317,
+   "close": 500.58
+  },
+  {
+   "ticker": "PKG",
+   "name": "Packaging Corporation of America",
+   "type": "death",
+   "barTime": "2026-12-08T09:30",
+   "ema36": 246.0788,
+   "ema90": 246.254,
+   "close": 242.865
+  },
+  {
+   "ticker": "RMD",
+   "name": "ResMed",
+   "type": "golden",
+   "barTime": "2026-12-08T11:30",
+   "ema36": 238.4355,
+   "ema90": 238.3934,
+   "close": 240.865
+  },
+  {
+   "ticker": "SOLV",
+   "name": "Solventum",
+   "type": "golden",
+   "barTime": "2026-12-08T15:30",
+   "ema36": 86.7433,
+   "ema90": 86.7315,
+   "close": 87.8
+  },
+  {
+   "ticker": "SYK",
+   "name": "Stryker Corporation",
+   "type": "death",
+   "barTime": "2026-12-08T15:30",
+   "ema36": 315.0667,
+   "ema90": 315.1429,
+   "close": 305.72
+  },
+  {
+   "ticker": "TEL",
+   "name": "TE Connectivity",
+   "type": "death",
+   "barTime": "2026-12-08T11:30",
+   "ema36": 214.3557,
+   "ema90": 214.5129,
+   "close": 209.88
+  },
+  {
+   "ticker": "TXT",
+   "name": "Textron",
+   "type": "death",
+   "barTime": "2026-12-08T09:30",
+   "ema36": 82.4802,
+   "ema90": 82.5125,
+   "close": 80.91
+  },
+  {
+   "ticker": "VICI",
+   "name": "Vici Properties",
+   "type": "death",
+   "barTime": "2026-12-08T11:30",
+   "ema36": 24.5261,
+   "ema90": 24.5283,
+   "close": 24.1798
+  }
+ ],
+ "bb": [
+  {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "type": "below",
+   "close": 73.55,
+   "upper": 81.6468,
+   "lower": 74.3166,
+   "beta": 0.0818,
+   "betaMean": 0.1664
+  }
+ ]
+}
