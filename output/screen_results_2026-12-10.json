@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-10",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "AEP",
+   "name": "American Electric Power",
+   "type": "death",
+   "barTime": "2026-12-09T11:30",
+   "ema36": 127.7872,
+   "ema90": 127.8041,
+   "close": 125.165
+  },
+  {
+   "ticker": "APH",
+   "name": "Amphenol",
+   "type": "death",
+   "barTime": "2026-12-09T09:30",
+   "ema36": 78.1312,
+   "ema90": 78.1388,
+   "close": 77.02
+  },
+  {
+   "ticker": "ATO",
+   "name": "Atmos Energy",
+   "type": "death",
+   "barTime": "2026-12-09T09:30",
+   "ema36": 171.7829,
+   "ema90": 171.7956,
+   "close": 170.09
+  },
+  {
+   "ticker": "BF-B",
+   "name": "Brown\u2013Forman",
+   "type": "death",
+   "barTime": "2026-12-09T09:30",
+   "ema36": 29.4981,
+   "ema90": 29.5154,
+   "close": 28.885
+  },
+  {
+   "ticker": "CCI",
+   "name": "Crown Castle",
+   "type": "golden",
+   "barTime": "2026-12-09T09:30",
+   "ema36": 84.7567,
+   "ema90": 84.7537,
+   "close": 86.16
+  },
+  {
+   "ticker": "EFX",
+   "name": "Equifax",
+   "type": "death",
+   "barTime": "2026-12-09T13:30",
+   "ema36": 180.8798,
+   "ema90": 181.0,
+   "close": 178.15
+  },
+  {
+   "ticker": "FDX",
+   "name": "FedEx",
+   "type": "death",
+   "barTime": "2026-12-09T11:30",
+   "ema36": 314.517,
+   "ema90": 314.7096,
+   "close": 306.44
+  },
+  {
+   "ticker": "HAS",
+   "name": "Hasbro",
+   "type": "golden",
+   "barTime": "2026-12-09T11:30",
+   "ema36": 114.0395,
+   "ema90": 113.9204,
+   "close": 119.69
+  },
+  {
+   "ticker": "JKHY",
+   "name": "Jack Henry & Associates",
+   "type": "death",
+   "barTime": "2026-12-09T09:30",
+   "ema36": 172.2748,
+   "ema90": 172.3568,
+   "close": 162.34
+  },
+  {
+   "ticker": "LUV",
+   "name": "Southwest Airlines",
+   "type": "death",
+   "barTime": "2026-12-09T13:30",
+   "ema36": 45.2898,
+   "ema90": 45.3076,
+   "close": 42.39
+  },
+  {
+   "ticker": "NEM",
+   "name": "Newmont",
+   "type": "golden",
+   "barTime": "2026-12-09T11:30",
+   "ema36": 109.722,
+   "ema90": 109.7109,
+   "close": 112.0201
+  },
+  {
+   "ticker": "ORLY",
+   "name": "O'Reilly Automotive",
+   "type": "death",
+   "barTime": "2026-12-09T13:30",
+   "ema36": 92.081,
+   "ema90": 92.112,
+   "close": 90.51
+  },
+  {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "type": "death",
+   "barTime": "2026-12-09T13:30",
+   "ema36": 76.9681,
+   "ema90": 77.0706,
+   "close": 73.21
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure",
+   "type": "golden",
+   "barTime": "2026-12-09T09:30",
+   "ema36": 109.2112,
+   "ema90": 109.1182,
+   "close": 114.58
+  },
+  {
+   "ticker": "PGR",
+   "name": "Progressive Corporation",
+   "type": "golden",
+   "barTime": "2026-12-09T15:30",
+   "ema36": 230.6176,
+   "ema90": 230.6172,
+   "close": 230.87
+  },
+  {
+   "ticker": "PLD",
+   "name": "Prologis",
+   "type": "death",
+   "barTime": "2026-12-09T11:30",
+   "ema36": 127.4779,
+   "ema90": 127.4898,
+   "close": 127.275
+  },
+  {
+   "ticker": "PPL",
+   "name": "PPL Corporation",
+   "type": "death",
+   "barTime": "2026-12-09T15:30",
+   "ema36": 35.3141,
+   "ema90": 35.3272,
+   "close": 34.74
+  },
+  {
+   "ticker": "RMD",
+   "name": "ResMed",
+   "type": "death",
+   "barTime": "2026-12-09T09:30",
+   "ema36": 238.4779,
+   "ema90": 238.5157,
+   "close": 236.745
+  },
+  {
+   "ticker": "RVTY",
+   "name": "Revvity",
+   "type": "death",
+   "barTime": "2026-12-09T13:30",
+   "ema36": 154.3986,
+   "ema90": 154.4791,
+   "close": 150.325
+  },
+  {
+   "ticker": "TSCO",
+   "name": "Tractor Supply",
+   "type": "death",
+   "barTime": "2026-12-09T09:30",
+   "ema36": 36.9345,
+   "ema90": 37.0003,
+   "close": 34.835
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "type": "death",
+   "barTime": "2026-12-09T11:30",
+   "ema36": 387.5884,
+   "ema90": 388.0759,
+   "close": 355.15
+  },
+  {
+   "ticker": "UNP",
+   "name": "Union Pacific Corporation",
+   "type": "death",
+   "barTime": "2026-12-09T15:30",
+   "ema36": 297.4512,
+   "ema90": 297.503,
+   "close": 293.05
+  }
+ ],
+ "bb": []
+}
