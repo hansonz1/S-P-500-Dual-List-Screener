@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-11",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 349.1599,
+   "ema90": 349.2983,
+   "close": 341.75
+  },
+  {
+   "ticker": "AEE",
+   "name": "Ameren",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 112.2179,
+   "ema90": 112.2717,
+   "close": 109.36
+  },
+  {
+   "ticker": "AFL",
+   "name": "Aflac",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 124.6381,
+   "ema90": 124.7541,
+   "close": 121.27
+  },
+  {
+   "ticker": "APD",
+   "name": "Air Products",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 310.7317,
+   "ema90": 310.9937,
+   "close": 297.89
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 119.575,
+   "ema90": 119.6515,
+   "close": 114.49
+  },
+  {
+   "ticker": "AVY",
+   "name": "Avery Dennison",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 185.5125,
+   "ema90": 185.601,
+   "close": 180.735
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 194.8312,
+   "ema90": 194.9052,
+   "close": 180.6
+  },
+  {
+   "ticker": "BEN",
+   "name": "Franklin Resources",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 33.9246,
+   "ema90": 33.9248,
+   "close": 32.7699
+  },
+  {
+   "ticker": "BSX",
+   "name": "Boston Scientific",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 43.9859,
+   "ema90": 44.0178,
+   "close": 42.71
+  },
+  {
+   "ticker": "BX",
+   "name": "Blackstone Inc.",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 119.1717,
+   "ema90": 119.3447,
+   "close": 112.6675
+  },
+  {
+   "ticker": "CARR",
+   "name": "Carrier Global",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 53.9414,
+   "ema90": 53.9599,
+   "close": 51.915
+  },
+  {
+   "ticker": "CINF",
+   "name": "Cincinnati Financial",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 186.714,
+   "ema90": 186.8111,
+   "close": 180.39
+  },
+  {
+   "ticker": "CSX",
+   "name": "CSX Corporation",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 50.9801,
+   "ema90": 51.0609,
+   "close": 48.46
+  },
+  {
+   "ticker": "CTAS",
+   "name": "Cintas",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 222.302,
+   "ema90": 222.3367,
+   "close": 220.33
+  },
+  {
+   "ticker": "DE",
+   "name": "Deere & Company",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 653.4367,
+   "ema90": 653.7239,
+   "close": 638.3
+  },
+  {
+   "ticker": "DHI",
+   "name": "D. R. Horton",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 147.756,
+   "ema90": 147.9024,
+   "close": 142.975
+  },
+  {
+   "ticker": "DHR",
+   "name": "Danaher Corporation",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 229.2504,
+   "ema90": 229.3687,
+   "close": 222.18
+  },
+  {
+   "ticker": "DOV",
+   "name": "Dover Corporation",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 205.6579,
+   "ema90": 205.9377,
+   "close": 195.68
+  },
+  {
+   "ticker": "ECHO",
+   "name": "EchoStar",
+   "type": "golden",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 93.4077,
+   "ema90": 93.3842,
+   "close": 94.19
+  },
+  {
+   "ticker": "EG",
+   "name": "Everest Group",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 418.0941,
+   "ema90": 418.3497,
+   "close": 405.25
+  },
+  {
+   "ticker": "EMR",
+   "name": "Emerson Electric",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 162.8982,
+   "ema90": 163.0784,
+   "close": 155.385
+  },
+  {
+   "ticker": "ESS",
+   "name": "Essex Property Trust",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 273.2648,
+   "ema90": 273.4178,
+   "close": 268.5
+  },
+  {
+   "ticker": "EVRG",
+   "name": "Evergy",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 86.7318,
+   "ema90": 86.7892,
+   "close": 84.935
+  },
+  {
+   "ticker": "EXC",
+   "name": "Exelon",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 45.6337,
+   "ema90": 45.6347,
+   "close": 44.755
+  },
+  {
+   "ticker": "FAST",
+   "name": "Fastenal",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 53.1991,
+   "ema90": 53.2103,
+   "close": 52.18
+  },
+  {
+   "ticker": "FDXF",
+   "name": "FedEx Freight",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 124.8648,
+   "ema90": 124.8825,
+   "close": 117.86
+  },
+  {
+   "ticker": "FE",
+   "name": "FirstEnergy",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 46.9122,
+   "ema90": 46.9357,
+   "close": 46.04
+  },
+  {
+   "ticker": "FRT",
+   "name": "Federal Realty Investment Trust",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 111.8926,
+   "ema90": 111.9421,
+   "close": 110.29
+  },
+  {
+   "ticker": "GPN",
+   "name": "Global Payments",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 92.3234,
+   "ema90": 92.4177,
+   "close": 86.45
+  },
+  {
+   "ticker": "HUBB",
+   "name": "Hubbell Incorporated",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 437.3706,
+   "ema90": 437.4188,
+   "close": 425.33
+  },
+  {
+   "ticker": "IEX",
+   "name": "IDEX Corporation",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 232.859,
+   "ema90": 232.911,
+   "close": 224.7
+  },
+  {
+   "ticker": "ITW",
+   "name": "Illinois Tool Works",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 282.9067,
+   "ema90": 282.9339,
+   "close": 275.96
+  },
+  {
+   "ticker": "J",
+   "name": "Jacobs Solutions",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 152.3276,
+   "ema90": 152.3315,
+   "close": 150.2167
+  },
+  {
+   "ticker": "KMB",
+   "name": "Kimberly-Clark",
+   "type": "death",
+   "barTime": "2026-12-10T11:30",
+   "ema36": 108.1216,
+   "ema90": 108.1232,
+   "close": 105.1214
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola Company (The)",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 95.7981,
+   "ema90": 95.8009,
+   "close": 95.17
+  },
+  {
+   "ticker": "MCO",
+   "name": "Moody's Corporation",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 489.7958,
+   "ema90": 489.941,
+   "close": 476.14
+  },
+  {
+   "ticker": "NEM",
+   "name": "Newmont",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 109.7053,
+   "ema90": 109.7693,
+   "close": 107.5
+  },
+  {
+   "ticker": "NI",
+   "name": "NiSource",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 44.6384,
+   "ema90": 44.6408,
+   "close": 43.885
+  },
+  {
+   "ticker": "ODFL",
+   "name": "Old Dominion",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 176.7184,
+   "ema90": 176.7791,
+   "close": 169.41
+  },
+  {
+   "ticker": "PGR",
+   "name": "Progressive Corporation",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 230.542,
+   "ema90": 230.5769,
+   "close": 229.22
+  },
+  {
+   "ticker": "PHM",
+   "name": "PulteGroup",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 126.9749,
+   "ema90": 127.0553,
+   "close": 123.07
+  },
+  {
+   "ticker": "PYPL",
+   "name": "PayPal",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 57.5333,
+   "ema90": 57.645,
+   "close": 54.385
+  },
+  {
+   "ticker": "SOLV",
+   "name": "Solventum",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 86.6381,
+   "ema90": 86.7497,
+   "close": 84.155
+  },
+  {
+   "ticker": "SWK",
+   "name": "Stanley Black & Decker",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 108.8368,
+   "ema90": 108.8629,
+   "close": 102.57
+  },
+  {
+   "ticker": "TPR",
+   "name": "Tapestry, Inc.",
+   "type": "death",
+   "barTime": "2026-12-10T09:30",
+   "ema36": 126.8952,
+   "ema90": 127.1463,
+   "close": 120.63
+  },
+  {
+   "ticker": "WY",
+   "name": "Weyerhaeuser",
+   "type": "death",
+   "barTime": "2026-12-10T13:30",
+   "ema36": 20.3683,
+   "ema90": 20.3698,
+   "close": 19.995
+  },
+  {
+   "ticker": "XEL",
+   "name": "Xcel Energy",
+   "type": "death",
+   "barTime": "2026-12-10T15:30",
+   "ema36": 80.1858,
+   "ema90": 80.1899,
+   "close": 77.9
+  }
+ ],
+ "bb": [
+  {
+   "ticker": "LUV",
+   "name": "Southwest Airlines",
+   "type": "below",
+   "close": 40.955,
+   "upper": 49.8358,
+   "lower": 41.364,
+   "beta": 1.0238,
+   "betaMean": 1.4183
+  },
+  {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "type": "below",
+   "close": 71.73,
+   "upper": 83.0309,
+   "lower": 71.7367,
+   "beta": 0.143,
+   "betaMean": 0.1546
+  }
+ ]
+}
