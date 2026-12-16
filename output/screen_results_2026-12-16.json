@@ -1,0 +1,449 @@
+{
+ "date": "2026-12-16",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 289.4501,
+   "ema90": 289.5743,
+   "close": 282.68
+  },
+  {
+   "ticker": "ACN",
+   "name": "Accenture",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 240.4228,
+   "ema90": 240.8877,
+   "close": 228.1
+  },
+  {
+   "ticker": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 281.5508,
+   "ema90": 281.5656,
+   "close": 274.7325
+  },
+  {
+   "ticker": "ALLE",
+   "name": "Allegion",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 186.8545,
+   "ema90": 187.037,
+   "close": 180.255
+  },
+  {
+   "ticker": "AOS",
+   "name": "A. O. Smith",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 64.663,
+   "ema90": 64.7116,
+   "close": 62.03
+  },
+  {
+   "ticker": "CBRE",
+   "name": "CBRE Group",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 134.6534,
+   "ema90": 134.7719,
+   "close": 130.06
+  },
+  {
+   "ticker": "CL",
+   "name": "Colgate-Palmolive",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 97.8026,
+   "ema90": 97.8066,
+   "close": 95.8
+  },
+  {
+   "ticker": "CMS",
+   "name": "CMS Energy",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 70.2798,
+   "ema90": 70.2995,
+   "close": 68.88
+  },
+  {
+   "ticker": "CNP",
+   "name": "CenterPoint Energy",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 40.7391,
+   "ema90": 40.7833,
+   "close": 39.245
+  },
+  {
+   "ticker": "CPAY",
+   "name": "Corpay",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 447.1842,
+   "ema90": 447.5492,
+   "close": 432.83
+  },
+  {
+   "ticker": "DUK",
+   "name": "Duke Energy",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 129.1873,
+   "ema90": 129.2905,
+   "close": 125.74
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 305.2308,
+   "ema90": 305.3769,
+   "close": 295.655
+  },
+  {
+   "ticker": "FERG",
+   "name": "Ferguson Enterprises",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 251.1365,
+   "ema90": 251.3353,
+   "close": 240.49
+  },
+  {
+   "ticker": "GWW",
+   "name": "W. W. Grainger",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 1431.9329,
+   "ema90": 1432.262,
+   "close": 1393.16
+  },
+  {
+   "ticker": "HD",
+   "name": "Home Depot (The)",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 346.0635,
+   "ema90": 346.2912,
+   "close": 332.38
+  },
+  {
+   "ticker": "HLT",
+   "name": "Hilton Worldwide",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 366.7035,
+   "ema90": 366.8825,
+   "close": 353.45
+  },
+  {
+   "ticker": "HST",
+   "name": "Host Hotels & Resorts",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 25.2423,
+   "ema90": 25.2567,
+   "close": 24.07
+  },
+  {
+   "ticker": "KR",
+   "name": "Kroger",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 68.1124,
+   "ema90": 68.1531,
+   "close": 65.98
+  },
+  {
+   "ticker": "LLY",
+   "name": "Lilly (Eli)",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 1385.4882,
+   "ema90": 1386.381,
+   "close": 1352.5959
+  },
+  {
+   "ticker": "MAR",
+   "name": "Marriott International",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 418.1092,
+   "ema90": 418.2916,
+   "close": 399.97
+  },
+  {
+   "ticker": "MAS",
+   "name": "Masco",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 83.8684,
+   "ema90": 84.0272,
+   "close": 78.9
+  },
+  {
+   "ticker": "MO",
+   "name": "Altria",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 76.6262,
+   "ema90": 76.6554,
+   "close": 73.67
+  },
+  {
+   "ticker": "NDSN",
+   "name": "Nordson Corporation",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 326.2337,
+   "ema90": 326.456,
+   "close": 318.75
+  },
+  {
+   "ticker": "OKE",
+   "name": "Oneok",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 89.5331,
+   "ema90": 89.6441,
+   "close": 86.335
+  },
+  {
+   "ticker": "PCAR",
+   "name": "Paccar",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 108.2713,
+   "ema90": 108.3223,
+   "close": 104.52
+  },
+  {
+   "ticker": "PH",
+   "name": "Parker Hannifin",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 936.0943,
+   "ema90": 936.4398,
+   "close": 913.59
+  },
+  {
+   "ticker": "PSA",
+   "name": "Public Storage",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 330.4688,
+   "ema90": 330.6131,
+   "close": 318.73
+  },
+  {
+   "ticker": "PWR",
+   "name": "Quanta Services",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 612.9362,
+   "ema90": 613.6264,
+   "close": 587.95
+  },
+  {
+   "ticker": "ROL",
+   "name": "Rollins, Inc.",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 37.3319,
+   "ema90": 37.3488,
+   "close": 36.565
+  },
+  {
+   "ticker": "ROP",
+   "name": "Roper Technologies",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 471.2711,
+   "ema90": 471.9986,
+   "close": 446.86
+  },
+  {
+   "ticker": "RSG",
+   "name": "Republic Services",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 247.3162,
+   "ema90": 247.4328,
+   "close": 241.24
+  },
+  {
+   "ticker": "SBAC",
+   "name": "SBA Communications",
+   "type": "golden",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 180.008,
+   "ema90": 179.9738,
+   "close": 181.34
+  },
+  {
+   "ticker": "SHW",
+   "name": "Sherwin-Williams",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 351.1494,
+   "ema90": 351.5624,
+   "close": 337.16
+  },
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "type": "golden",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 6.9999,
+   "ema90": 6.9879,
+   "close": 7.795
+  },
+  {
+   "ticker": "SO",
+   "name": "Southern Company",
+   "type": "death",
+   "barTime": "2026-12-15T09:30",
+   "ema36": 93.9503,
+   "ema90": 93.957,
+   "close": 91.745
+  },
+  {
+   "ticker": "SPG",
+   "name": "Simon Property Group",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 227.9435,
+   "ema90": 228.1817,
+   "close": 220.1
+  },
+  {
+   "ticker": "SPGI",
+   "name": "S&P Global",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 460.7951,
+   "ema90": 460.9473,
+   "close": 442.02
+  },
+  {
+   "ticker": "STE",
+   "name": "Steris",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 253.065,
+   "ema90": 253.0898,
+   "close": 248.01
+  },
+  {
+   "ticker": "TGT",
+   "name": "Target Corporation",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 167.3239,
+   "ema90": 167.5877,
+   "close": 158.61
+  },
+  {
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 641.8731,
+   "ema90": 642.6203,
+   "close": 610.03
+  },
+  {
+   "ticker": "UPS",
+   "name": "United Parcel Service",
+   "type": "death",
+   "barTime": "2026-12-15T15:30",
+   "ema36": 111.3583,
+   "ema90": 111.4595,
+   "close": 107.15
+  },
+  {
+   "ticker": "WEC",
+   "name": "WEC Energy Group",
+   "type": "death",
+   "barTime": "2026-12-15T13:30",
+   "ema36": 116.9146,
+   "ema90": 116.9273,
+   "close": 114.25
+  },
+  {
+   "ticker": "ZTS",
+   "name": "Zoetis",
+   "type": "death",
+   "barTime": "2026-12-15T11:30",
+   "ema36": 81.2818,
+   "ema90": 81.3404,
+   "close": 78.185
+  }
+ ],
+ "bb": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "type": "below",
+   "close": 327.63,
+   "upper": 369.6588,
+   "lower": 327.6326,
+   "beta": 0.535,
+   "betaMean": 0.5742
+  },
+  {
+   "ticker": "AVY",
+   "name": "Avery Dennison",
+   "type": "below",
+   "close": 172.89,
+   "upper": 197.0908,
+   "lower": 173.3692,
+   "beta": 0.3098,
+   "betaMean": 0.4648
+  },
+  {
+   "ticker": "GPC",
+   "name": "Genuine Parts Company",
+   "type": "below",
+   "close": 113.73,
+   "upper": 129.736,
+   "lower": 115.3251,
+   "beta": 0.3293,
+   "betaMean": 0.3676
+  },
+  {
+   "ticker": "MAS",
+   "name": "Masco",
+   "type": "below",
+   "close": 77.16,
+   "upper": 91.2604,
+   "lower": 78.0537,
+   "beta": 0.6121,
+   "betaMean": 1.0323
+  },
+  {
+   "ticker": "PPG",
+   "name": "PPG Industries",
+   "type": "below",
+   "close": 114.13,
+   "upper": 129.6183,
+   "lower": 114.1352,
+   "beta": 0.7471,
+   "betaMean": 1.0984
+  }
+ ]
+}
