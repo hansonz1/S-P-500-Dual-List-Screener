@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-17",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "BRO",
+   "name": "Brown & Brown",
+   "type": "death",
+   "barTime": "2026-12-16T13:30",
+   "ema36": 73.7057,
+   "ema90": 73.7462,
+   "close": 71.71
+  },
+  {
+   "ticker": "CPAY",
+   "name": "Corpay",
+   "type": "golden",
+   "barTime": "2026-12-16T13:30",
+   "ema36": 447.1773,
+   "ema90": 447.0733,
+   "close": 449.88
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "type": "death",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 237.715,
+   "ema90": 237.7891,
+   "close": 232.85
+  },
+  {
+   "ticker": "CSGP",
+   "name": "CoStar Group",
+   "type": "death",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 31.9794,
+   "ema90": 32.0467,
+   "close": 29.64
+  },
+  {
+   "ticker": "DOC",
+   "name": "Healthpeak Properties",
+   "type": "death",
+   "barTime": "2026-12-16T13:30",
+   "ema36": 20.0728,
+   "ema90": 20.0762,
+   "close": 19.855
+  },
+  {
+   "ticker": "DRI",
+   "name": "Darden Restaurants",
+   "type": "death",
+   "barTime": "2026-12-16T15:30",
+   "ema36": 233.4551,
+   "ema90": 233.662,
+   "close": 228.06
+  },
+  {
+   "ticker": "EL",
+   "name": "Est\u00e9e Lauder Companies (The)",
+   "type": "death",
+   "barTime": "2026-12-16T09:30",
+   "ema36": 109.8446,
+   "ema90": 110.0409,
+   "close": 104.085
+  },
+  {
+   "ticker": "EXR",
+   "name": "Extra Space Storage",
+   "type": "death",
+   "barTime": "2026-12-16T15:30",
+   "ema36": 157.0027,
+   "ema90": 157.0584,
+   "close": 155.12
+  },
+  {
+   "ticker": "HON",
+   "name": "Honeywell Technologies",
+   "type": "death",
+   "barTime": "2026-12-16T09:30",
+   "ema36": 226.5444,
+   "ema90": 226.5745,
+   "close": 213.81
+  },
+  {
+   "ticker": "HSY",
+   "name": "Hershey Company (The)",
+   "type": "death",
+   "barTime": "2026-12-16T15:30",
+   "ema36": 175.9829,
+   "ema90": 176.2501,
+   "close": 167.24
+  },
+  {
+   "ticker": "HUM",
+   "name": "Humana",
+   "type": "golden",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 419.3404,
+   "ema90": 419.1537,
+   "close": 430.735
+  },
+  {
+   "ticker": "INCY",
+   "name": "Incyte",
+   "type": "death",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 118.862,
+   "ema90": 118.8765,
+   "close": 118.06
+  },
+  {
+   "ticker": "IR",
+   "name": "Ingersoll Rand",
+   "type": "death",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 84.4389,
+   "ema90": 84.477,
+   "close": 82.03
+  },
+  {
+   "ticker": "LHX",
+   "name": "L3Harris",
+   "type": "death",
+   "barTime": "2026-12-16T13:30",
+   "ema36": 263.2649,
+   "ema90": 263.3291,
+   "close": 256.655
+  },
+  {
+   "ticker": "LOW",
+   "name": "Lowe's",
+   "type": "death",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 227.496,
+   "ema90": 227.5807,
+   "close": 216.31
+  },
+  {
+   "ticker": "MMM",
+   "name": "3M",
+   "type": "death",
+   "barTime": "2026-12-16T09:30",
+   "ema36": 185.5638,
+   "ema90": 185.7577,
+   "close": 177.46
+  },
+  {
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "type": "death",
+   "barTime": "2026-12-16T15:30",
+   "ema36": 232.8419,
+   "ema90": 232.9628,
+   "close": 220.76
+  },
+  {
+   "ticker": "MSCI",
+   "name": "MSCI",
+   "type": "death",
+   "barTime": "2026-12-16T15:30",
+   "ema36": 641.9454,
+   "ema90": 641.9681,
+   "close": 632.14
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "type": "golden",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 738.3847,
+   "ema90": 737.6267,
+   "close": 786.285
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure",
+   "type": "golden",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 109.5562,
+   "ema90": 109.3283,
+   "close": 116.68
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "type": "death",
+   "barTime": "2026-12-16T09:30",
+   "ema36": 68.5372,
+   "ema90": 68.6767,
+   "close": 64.425
+  },
+  {
+   "ticker": "RCL",
+   "name": "Royal Caribbean Group",
+   "type": "death",
+   "barTime": "2026-12-16T15:30",
+   "ema36": 320.1784,
+   "ema90": 320.1962,
+   "close": 306.12
+  },
+  {
+   "ticker": "T",
+   "name": "AT&T",
+   "type": "death",
+   "barTime": "2026-12-16T09:30",
+   "ema36": 22.5459,
+   "ema90": 22.551,
+   "close": 22.155
+  },
+  {
+   "ticker": "TTWO",
+   "name": "Take-Two Interactive",
+   "type": "death",
+   "barTime": "2026-12-16T09:30",
+   "ema36": 223.0279,
+   "ema90": 223.7193,
+   "close": 198.6
+  },
+  {
+   "ticker": "TYL",
+   "name": "Tyler Technologies",
+   "type": "death",
+   "barTime": "2026-12-16T15:30",
+   "ema36": 412.1105,
+   "ema90": 412.1321,
+   "close": 402.77
+  },
+  {
+   "ticker": "WDC",
+   "name": "Western Digital",
+   "type": "golden",
+   "barTime": "2026-12-16T11:30",
+   "ema36": 312.5654,
+   "ema90": 311.7909,
+   "close": 334.045
+  },
+  {
+   "ticker": "WM",
+   "name": "Waste Management",
+   "type": "death",
+   "barTime": "2026-12-16T13:30",
+   "ema36": 240.4396,
+   "ema90": 240.6488,
+   "close": 234.75
+  },
+  {
+   "ticker": "WYNN",
+   "name": "Wynn Resorts",
+   "type": "death",
+   "barTime": "2026-12-16T15:30",
+   "ema36": 82.8005,
+   "ema90": 82.841,
+   "close": 79.38
+  }
+ ],
+ "bb": [
+  {
+   "ticker": "TXT",
+   "name": "Textron",
+   "type": "below",
+   "close": 76.47,
+   "upper": 86.7303,
+   "lower": 76.7815,
+   "beta": 0.445,
+   "betaMean": 0.4882
+  }
+ ]
+}
