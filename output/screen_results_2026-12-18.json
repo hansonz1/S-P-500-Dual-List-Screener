@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-18",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "CHD",
+   "name": "Church & Dwight",
+   "type": "death",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 110.9725,
+   "ema90": 111.0142,
+   "close": 109.59
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "type": "golden",
+   "barTime": "2026-12-17T11:30",
+   "ema36": 237.9379,
+   "ema90": 237.8804,
+   "close": 241.365
+  },
+  {
+   "ticker": "EQIX",
+   "name": "Equinix",
+   "type": "golden",
+   "barTime": "2026-12-17T09:30",
+   "ema36": 1009.1764,
+   "ema90": 1009.1345,
+   "close": 1050.595
+  },
+  {
+   "ticker": "FLEX",
+   "name": "Flex Ltd.",
+   "type": "golden",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 76.0009,
+   "ema90": 75.8393,
+   "close": 87.75
+  },
+  {
+   "ticker": "HCA",
+   "name": "HCA Healthcare",
+   "type": "golden",
+   "barTime": "2026-12-17T15:30",
+   "ema36": 476.7495,
+   "ema90": 476.652,
+   "close": 483.7
+  },
+  {
+   "ticker": "IQV",
+   "name": "IQVIA",
+   "type": "golden",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 261.1445,
+   "ema90": 260.9042,
+   "close": 269.44
+  },
+  {
+   "ticker": "JBL",
+   "name": "Jabil",
+   "type": "golden",
+   "barTime": "2026-12-17T09:30",
+   "ema36": 249.6199,
+   "ema90": 248.4721,
+   "close": 307.095
+  },
+  {
+   "ticker": "LII",
+   "name": "Lennox International",
+   "type": "death",
+   "barTime": "2026-12-17T11:30",
+   "ema36": 353.2044,
+   "ema90": 353.2094,
+   "close": 344.735
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum",
+   "type": "golden",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 599.855,
+   "ema90": 596.9308,
+   "close": 695.11
+  },
+  {
+   "ticker": "LMT",
+   "name": "Lockheed Martin",
+   "type": "death",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 599.4072,
+   "ema90": 599.7911,
+   "close": 584.82
+  },
+  {
+   "ticker": "MAA",
+   "name": "Mid-America Apartment Communities",
+   "type": "golden",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 116.7243,
+   "ema90": 116.7083,
+   "close": 117.88
+  },
+  {
+   "ticker": "MCK",
+   "name": "McKesson",
+   "type": "death",
+   "barTime": "2026-12-17T09:30",
+   "ema36": 1058.6327,
+   "ema90": 1059.1619,
+   "close": 1022.25
+  },
+  {
+   "ticker": "MKC",
+   "name": "McCormick & Company",
+   "type": "death",
+   "barTime": "2026-12-17T11:30",
+   "ema36": 48.1065,
+   "ema90": 48.1381,
+   "close": 47.11
+  },
+  {
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "type": "golden",
+   "barTime": "2026-12-17T09:30",
+   "ema36": 235.1998,
+   "ema90": 233.5924,
+   "close": 276.46
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors",
+   "type": "golden",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 255.7691,
+   "ema90": 255.6499,
+   "close": 271.12
+  },
+  {
+   "ticker": "O",
+   "name": "Realty Income",
+   "type": "death",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 58.8724,
+   "ema90": 58.8802,
+   "close": 58.5
+  },
+  {
+   "ticker": "OMC",
+   "name": "Omnicom Group",
+   "type": "death",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 89.2757,
+   "ema90": 89.3202,
+   "close": 85.59
+  },
+  {
+   "ticker": "PWR",
+   "name": "Quanta Services",
+   "type": "golden",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 613.2217,
+   "ema90": 612.4037,
+   "close": 655.38
+  },
+  {
+   "ticker": "STX",
+   "name": "Seagate Technology",
+   "type": "golden",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 545.4789,
+   "ema90": 544.235,
+   "close": 631.96
+  },
+  {
+   "ticker": "STZ",
+   "name": "Constellation Brands",
+   "type": "death",
+   "barTime": "2026-12-17T11:30",
+   "ema36": 141.6647,
+   "ema90": 141.8052,
+   "close": 136.82
+  },
+  {
+   "ticker": "T",
+   "name": "AT&T",
+   "type": "golden",
+   "barTime": "2026-12-17T15:30",
+   "ema36": 22.5341,
+   "ema90": 22.5267,
+   "close": 22.78
+  },
+  {
+   "ticker": "VMC",
+   "name": "Vulcan Materials Company",
+   "type": "death",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 282.3874,
+   "ema90": 282.4083,
+   "close": 277.49
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra Corp.",
+   "type": "golden",
+   "barTime": "2026-12-17T11:30",
+   "ema36": 130.1508,
+   "ema90": 130.1402,
+   "close": 135.505
+  },
+  {
+   "ticker": "WYNN",
+   "name": "Wynn Resorts",
+   "type": "death",
+   "barTime": "2026-12-17T13:30",
+   "ema36": 82.7283,
+   "ema90": 82.7363,
+   "close": 82.43
+  }
+ ],
+ "bb": []
+}
