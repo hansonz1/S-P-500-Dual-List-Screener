@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-22",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "type": "golden",
+   "barTime": "2026-12-21T09:30",
+   "ema36": 460.4628,
+   "ema90": 459.9274,
+   "close": 495.19
+  },
+  {
+   "ticker": "AME",
+   "name": "Ametek",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 235.3367,
+   "ema90": 235.1977,
+   "close": 241.51
+  },
+  {
+   "ticker": "BRK-B",
+   "name": "Berkshire Hathaway",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 568.6243,
+   "ema90": 568.5792,
+   "close": 577.78
+  },
+  {
+   "ticker": "CBRE",
+   "name": "CBRE Group",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 134.4847,
+   "ema90": 134.4836,
+   "close": 135.33
+  },
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "type": "golden",
+   "barTime": "2026-12-21T09:30",
+   "ema36": 273.1994,
+   "ema90": 272.9278,
+   "close": 291.75
+  },
+  {
+   "ticker": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "type": "death",
+   "barTime": "2026-12-21T13:30",
+   "ema36": 36.8473,
+   "ema90": 36.8648,
+   "close": 36.04
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "type": "golden",
+   "barTime": "2026-12-21T09:30",
+   "ema36": 338.3815,
+   "ema90": 338.3037,
+   "close": 349.82
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor Company",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 11.7971,
+   "ema90": 11.7879,
+   "close": 12.495
+  },
+  {
+   "ticker": "FIX",
+   "name": "Comfort Systems USA",
+   "type": "golden",
+   "barTime": "2026-12-21T11:30",
+   "ema36": 1164.6494,
+   "ema90": 1163.6261,
+   "close": 1216.895
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "type": "golden",
+   "barTime": "2026-12-21T13:30",
+   "ema36": 770.5081,
+   "ema90": 770.2829,
+   "close": 821.325
+  },
+  {
+   "ticker": "GM",
+   "name": "General Motors",
+   "type": "golden",
+   "barTime": "2026-12-21T09:30",
+   "ema36": 83.6782,
+   "ema90": 83.5646,
+   "close": 89.01
+  },
+  {
+   "ticker": "HAS",
+   "name": "Hasbro",
+   "type": "death",
+   "barTime": "2026-12-21T11:30",
+   "ema36": 114.9185,
+   "ema90": 115.1584,
+   "close": 105.555
+  },
+  {
+   "ticker": "KMI",
+   "name": "Kinder Morgan",
+   "type": "golden",
+   "barTime": "2026-12-21T13:30",
+   "ema36": 32.0575,
+   "ema90": 32.0552,
+   "close": 33.095
+  },
+  {
+   "ticker": "LHX",
+   "name": "L3Harris",
+   "type": "golden",
+   "barTime": "2026-12-21T11:30",
+   "ema36": 263.0811,
+   "ema90": 262.8653,
+   "close": 270.68
+  },
+  {
+   "ticker": "LMT",
+   "name": "Lockheed Martin",
+   "type": "golden",
+   "barTime": "2026-12-21T11:30",
+   "ema36": 599.7764,
+   "ema90": 599.5165,
+   "close": 607.84
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh McLennan",
+   "type": "death",
+   "barTime": "2026-12-21T11:30",
+   "ema36": 208.8522,
+   "ema90": 208.8622,
+   "close": 207.06
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 60.7151,
+   "ema90": 60.6858,
+   "close": 63.055
+  },
+  {
+   "ticker": "ON",
+   "name": "ON Semiconductor",
+   "type": "golden",
+   "barTime": "2026-12-21T13:30",
+   "ema36": 66.7788,
+   "ema90": 66.7161,
+   "close": 70.31
+  },
+  {
+   "ticker": "PH",
+   "name": "Parker Hannifin",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 934.7763,
+   "ema90": 934.4301,
+   "close": 946.01
+  },
+  {
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 139.4385,
+   "ema90": 139.4339,
+   "close": 142.3
+  },
+  {
+   "ticker": "RCL",
+   "name": "Royal Caribbean Group",
+   "type": "death",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 319.4802,
+   "ema90": 319.5044,
+   "close": 318.11
+  },
+  {
+   "ticker": "RDDT",
+   "name": "Reddit",
+   "type": "golden",
+   "barTime": "2026-12-21T09:30",
+   "ema36": 99.514,
+   "ema90": 99.2653,
+   "close": 112.02
+  },
+  {
+   "ticker": "ROL",
+   "name": "Rollins, Inc.",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 37.2225,
+   "ema90": 37.2178,
+   "close": 37.8
+  },
+  {
+   "ticker": "SCHW",
+   "name": "Charles Schwab Corporation",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 92.0823,
+   "ema90": 92.0804,
+   "close": 94.03
+  },
+  {
+   "ticker": "TJX",
+   "name": "TJX Companies",
+   "type": "death",
+   "barTime": "2026-12-21T09:30",
+   "ema36": 138.2182,
+   "ema90": 138.2663,
+   "close": 137.6
+  },
+  {
+   "ticker": "TRMB",
+   "name": "Trimble Inc.",
+   "type": "golden",
+   "barTime": "2026-12-21T15:30",
+   "ema36": 55.233,
+   "ema90": 55.2234,
+   "close": 56.27
+  },
+  {
+   "ticker": "TXN",
+   "name": "Texas Instruments",
+   "type": "golden",
+   "barTime": "2026-12-21T13:30",
+   "ema36": 282.8609,
+   "ema90": 282.5306,
+   "close": 296.765
+  },
+  {
+   "ticker": "ZBH",
+   "name": "Zimmer Biomet",
+   "type": "death",
+   "barTime": "2026-12-21T09:30",
+   "ema36": 105.2765,
+   "ema90": 105.3217,
+   "close": 103.205
+  }
+ ],
+ "bb": []
+}
