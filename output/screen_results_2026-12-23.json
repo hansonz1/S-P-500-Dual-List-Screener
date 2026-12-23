@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-23",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "CAH",
+   "name": "Cardinal Health",
+   "type": "golden",
+   "barTime": "2026-12-22T13:30",
+   "ema36": 268.8189,
+   "ema90": 268.6487,
+   "close": 274.76
+  },
+  {
+   "ticker": "CDNS",
+   "name": "Cadence Design Systems",
+   "type": "death",
+   "barTime": "2026-12-22T13:30",
+   "ema36": 309.0865,
+   "ema90": 309.7986,
+   "close": 280.005
+  },
+  {
+   "ticker": "DASH",
+   "name": "DoorDash",
+   "type": "golden",
+   "barTime": "2026-12-22T09:30",
+   "ema36": 171.5689,
+   "ema90": 171.5609,
+   "close": 175.53
+  },
+  {
+   "ticker": "DD",
+   "name": "DuPont",
+   "type": "death",
+   "barTime": "2026-12-22T09:30",
+   "ema36": 152.5619,
+   "ema90": 152.5635,
+   "close": 150.12
+  },
+  {
+   "ticker": "HON",
+   "name": "Honeywell Technologies",
+   "type": "golden",
+   "barTime": "2026-12-22T09:30",
+   "ema36": 225.7382,
+   "ema90": 225.6542,
+   "close": 229.12
+  },
+  {
+   "ticker": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "type": "golden",
+   "barTime": "2026-12-22T15:30",
+   "ema36": 46.3813,
+   "ema90": 46.3549,
+   "close": 48.53
+  },
+  {
+   "ticker": "HPQ",
+   "name": "HP Inc.",
+   "type": "golden",
+   "barTime": "2026-12-22T13:30",
+   "ema36": 29.8033,
+   "ema90": 29.7414,
+   "close": 31.785
+  },
+  {
+   "ticker": "MCHP",
+   "name": "Microchip Technology",
+   "type": "golden",
+   "barTime": "2026-12-22T13:30",
+   "ema36": 61.978,
+   "ema90": 61.8823,
+   "close": 65.66
+  },
+  {
+   "ticker": "MCK",
+   "name": "McKesson",
+   "type": "golden",
+   "barTime": "2026-12-22T11:30",
+   "ema36": 1058.9962,
+   "ema90": 1058.4852,
+   "close": 1073.3101
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh McLennan",
+   "type": "golden",
+   "barTime": "2026-12-22T11:30",
+   "ema36": 208.8602,
+   "ema90": 208.857,
+   "close": 209.895
+  },
+  {
+   "ticker": "NUE",
+   "name": "Nucor",
+   "type": "golden",
+   "barTime": "2026-12-22T09:30",
+   "ema36": 256.5901,
+   "ema90": 256.3206,
+   "close": 266.585
+  },
+  {
+   "ticker": "OKE",
+   "name": "Oneok",
+   "type": "golden",
+   "barTime": "2026-12-22T09:30",
+   "ema36": 89.5319,
+   "ema90": 89.4224,
+   "close": 92.92
+  },
+  {
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "type": "death",
+   "barTime": "2026-12-22T09:30",
+   "ema36": 139.3872,
+   "ema90": 139.51,
+   "close": 138.49
+  },
+  {
+   "ticker": "SPGI",
+   "name": "S&P Global",
+   "type": "golden",
+   "barTime": "2026-12-22T11:30",
+   "ema36": 459.5292,
+   "ema90": 459.3552,
+   "close": 466.11
+  },
+  {
+   "ticker": "TEL",
+   "name": "TE Connectivity",
+   "type": "golden",
+   "barTime": "2026-12-22T15:30",
+   "ema36": 211.3646,
+   "ema90": 211.2684,
+   "close": 216.42
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "type": "golden",
+   "barTime": "2026-12-22T15:30",
+   "ema36": 380.4739,
+   "ema90": 380.122,
+   "close": 392.35
+  },
+  {
+   "ticker": "UPS",
+   "name": "United Parcel Service",
+   "type": "golden",
+   "barTime": "2026-12-22T15:30",
+   "ema36": 111.135,
+   "ema90": 111.104,
+   "close": 113.22
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "type": "golden",
+   "barTime": "2026-12-22T15:30",
+   "ema36": 349.8483,
+   "ema90": 349.7851,
+   "close": 365.74
+  }
+ ],
+ "bb": []
+}
