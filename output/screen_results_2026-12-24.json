@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-24",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "ABT",
+   "name": "Abbott Laboratories",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 105.3246,
+   "ema90": 105.3119,
+   "close": 106.78
+  },
+  {
+   "ticker": "APH",
+   "name": "Amphenol",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 76.7842,
+   "ema90": 76.7836,
+   "close": 78.295
+  },
+  {
+   "ticker": "BAX",
+   "name": "Baxter International",
+   "type": "golden",
+   "barTime": "2026-12-23T09:30",
+   "ema36": 25.8909,
+   "ema90": 25.8864,
+   "close": 26.305
+  },
+  {
+   "ticker": "CLX",
+   "name": "Clorox",
+   "type": "death",
+   "barTime": "2026-12-23T11:30",
+   "ema36": 108.2852,
+   "ema90": 108.3081,
+   "close": 104.23
+  },
+  {
+   "ticker": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 36.8467,
+   "ema90": 36.8414,
+   "close": 37.055
+  },
+  {
+   "ticker": "CPT",
+   "name": "Camden Property Trust",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 98.0498,
+   "ema90": 98.0258,
+   "close": 100.16
+  },
+  {
+   "ticker": "DLR",
+   "name": "Digital Realty",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 170.1125,
+   "ema90": 170.0809,
+   "close": 173.63
+  },
+  {
+   "ticker": "ESS",
+   "name": "Essex Property Trust",
+   "type": "golden",
+   "barTime": "2026-12-23T11:30",
+   "ema36": 272.5677,
+   "ema90": 272.5315,
+   "close": 277.35
+  },
+  {
+   "ticker": "IR",
+   "name": "Ingersoll Rand",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 84.2625,
+   "ema90": 84.2596,
+   "close": 85.2
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 420.8324,
+   "ema90": 420.4619,
+   "close": 436.64
+  },
+  {
+   "ticker": "JCI",
+   "name": "Johnson Controls",
+   "type": "golden",
+   "barTime": "2026-12-23T11:30",
+   "ema36": 139.3623,
+   "ema90": 139.2706,
+   "close": 142.105
+  },
+  {
+   "ticker": "NWS",
+   "name": "News Corp (Class B)",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 29.5728,
+   "ema90": 29.5725,
+   "close": 30.075
+  },
+  {
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 139.5339,
+   "ema90": 139.4959,
+   "close": 141.87
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Supermicro",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 24.9022,
+   "ema90": 24.8806,
+   "close": 27.205
+  },
+  {
+   "ticker": "TMUS",
+   "name": "T-Mobile US",
+   "type": "golden",
+   "barTime": "2026-12-23T11:30",
+   "ema36": 164.0773,
+   "ema90": 163.9018,
+   "close": 169.7
+  },
+  {
+   "ticker": "URI",
+   "name": "United Rentals",
+   "type": "golden",
+   "barTime": "2026-12-23T11:30",
+   "ema36": 1089.4957,
+   "ema90": 1088.4047,
+   "close": 1119.65
+  },
+  {
+   "ticker": "ZTS",
+   "name": "Zoetis",
+   "type": "golden",
+   "barTime": "2026-12-23T09:30",
+   "ema36": 80.8608,
+   "ema90": 80.8314,
+   "close": 82.52
+  }
+ ],
+ "bb": []
+}
