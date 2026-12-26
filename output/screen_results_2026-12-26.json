@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-26",
+ "stats": {
+  "total": 503,
+  "ok": 503,
+  "failed": []
+ },
+ "cross": [
+  {
+   "ticker": "ABT",
+   "name": "Abbott Laboratories",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 105.3245,
+   "ema90": 105.3146,
+   "close": 106.78
+  },
+  {
+   "ticker": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "type": "golden",
+   "barTime": "2026-12-24T09:30",
+   "ema36": 280.8233,
+   "ema90": 280.7355,
+   "close": 285.51
+  },
+  {
+   "ticker": "APH",
+   "name": "Amphenol",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 76.7842,
+   "ema90": 76.7835,
+   "close": 78.295
+  },
+  {
+   "ticker": "BXP",
+   "name": "BXP, Inc.",
+   "type": "golden",
+   "barTime": "2026-12-24T09:30",
+   "ema36": 62.7958,
+   "ema90": 62.7798,
+   "close": 63.6095
+  },
+  {
+   "ticker": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 36.8579,
+   "ema90": 36.8522,
+   "close": 37.055
+  },
+  {
+   "ticker": "CPT",
+   "name": "Camden Property Trust",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 98.0498,
+   "ema90": 98.0276,
+   "close": 100.16
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "type": "golden",
+   "barTime": "2026-12-24T09:30",
+   "ema36": 343.569,
+   "ema90": 342.855,
+   "close": 370.91
+  },
+  {
+   "ticker": "DLR",
+   "name": "Digital Realty",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 170.1129,
+   "ema90": 170.0847,
+   "close": 173.63
+  },
+  {
+   "ticker": "DXCM",
+   "name": "Dexcom",
+   "type": "golden",
+   "barTime": "2026-12-24T11:30",
+   "ema36": 79.5449,
+   "ema90": 79.4691,
+   "close": 81.91
+  },
+  {
+   "ticker": "EMR",
+   "name": "Emerson Electric",
+   "type": "golden",
+   "barTime": "2026-12-24T09:30",
+   "ema36": 160.8194,
+   "ema90": 160.7282,
+   "close": 165.28
+  },
+  {
+   "ticker": "HSIC",
+   "name": "Henry Schein",
+   "type": "golden",
+   "barTime": "2026-12-24T09:30",
+   "ema36": 85.5058,
+   "ema90": 85.4734,
+   "close": 86.54
+  },
+  {
+   "ticker": "HUBB",
+   "name": "Hubbell Incorporated",
+   "type": "golden",
+   "barTime": "2026-12-24T09:30",
+   "ema36": 434.0842,
+   "ema90": 433.6573,
+   "close": 446.825
+  },
+  {
+   "ticker": "IR",
+   "name": "Ingersoll Rand",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 84.2625,
+   "ema90": 84.2583,
+   "close": 85.2
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 420.832,
+   "ema90": 420.4819,
+   "close": 436.64
+  },
+  {
+   "ticker": "KR",
+   "name": "Kroger",
+   "type": "golden",
+   "barTime": "2026-12-24T09:30",
+   "ema36": 67.968,
+   "ema90": 67.9506,
+   "close": 69.07
+  },
+  {
+   "ticker": "MNST",
+   "name": "Monster Beverage",
+   "type": "golden",
+   "barTime": "2026-12-24T11:30",
+   "ema36": 44.0694,
+   "ema90": 44.0612,
+   "close": 44.57
+  },
+  {
+   "ticker": "MSCI",
+   "name": "MSCI",
+   "type": "golden",
+   "barTime": "2026-12-24T11:30",
+   "ema36": 640.9261,
+   "ema90": 640.9042,
+   "close": 652.6025
+  },
+  {
+   "ticker": "NWS",
+   "name": "News Corp (Class B)",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 29.5728,
+   "ema90": 29.5726,
+   "close": 30.075
+  },
+  {
+   "ticker": "O",
+   "name": "Realty Income",
+   "type": "golden",
+   "barTime": "2026-12-24T09:30",
+   "ema36": 58.8333,
+   "ema90": 58.8283,
+   "close": 59.62
+  },
+  {
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "type": "golden",
+   "barTime": "2026-12-23T15:30",
+   "ema36": 139.5339,
+   "ema90": 139.4891,
+   "close": 141.87
+  },
+  {
+   "ticker": "ROK",
+   "name": "Rockwell Automation",
+   "type": "golden",
+   "barTime": "2026-12-24T11:30",
+   "ema36": 394.9079,
+   "ema90": 394.7137,
+   "close": 406.39
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Supermicro",
+   "type": "golden",
+   "barTime": "2026-12-23T13:30",
+   "ema36": 24.9021,
+   "ema90": 24.8805,
+   "close": 27.205
+  }
+ ],
+ "bb": [
+  {
+   "ticker": "CPT",
+   "name": "Camden Property Trust",
+   "type": "above",
+   "close": 101.5569,
+   "upper": 101.3447,
+   "lower": 94.4543,
+   "beta": 0.1017,
+   "betaMean": 0.0917
+  },
+  {
+   "ticker": "MAA",
+   "name": "Mid-America Apartment Communities",
+   "type": "above",
+   "close": 123.02,
+   "upper": 122.7298,
+   "lower": 111.1703,
+   "beta": 0.0735,
+   "betaMean": 0.073
+  }
+ ]
+}
